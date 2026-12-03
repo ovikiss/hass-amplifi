@@ -2,6 +2,7 @@
   "domain": "amplifi",
   "name": "Amplifi",
   "config_flow": true,
+  "iot_class": "local_polling",
   "documentation": "https://github.com/ovikiss/hass-amplifi",
   "issue_tracker": "https://github.com/ovikiss/hass-amplifi/issues",
   "requirements": [],
@@ -12,5 +13,5 @@
   "codeowners": [
     "@ovikiss", "@puttyman"
   ],
-  "version": "2.1.6"
+  "version": "2.1.7"
 }
